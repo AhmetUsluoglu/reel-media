@@ -30,6 +30,11 @@
    "url": "https://github.com/mvanhorn/last30days-skill",
    "install": "npx skills add mvanhorn/last30days-skill -g"
   },
+  "27": {
+   "name": "magpie",
+   "url": "https://github.com/yetone/magpie",
+   "install": "curl -fsSL https://usemagpie.ai/install.sh | sh"
+  },
   "22": {
    "name": "minimind",
    "url": "https://github.com/jingyaogong/minimind",
@@ -166,6 +171,11 @@
    "name": "security-audit-skill",
    "url": "https://github.com/cloudflare/security-audit-skill",
    "install": "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit"
+  },
+  "DgS09nsM3jf": {
+   "name": "sherlock",
+   "url": "https://github.com/sherlock-project/sherlock",
+   "install": "pipx install sherlock-project"
   },
   "Df-furmDMIx": {
    "name": "superpowers",

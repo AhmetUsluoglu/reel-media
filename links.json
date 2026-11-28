@@ -40,6 +40,11 @@
    "url": "https://github.com/alibaba/open-code-review",
    "install": "npm install -g @alibaba-group/open-code-review"
   },
+  "26": {
+   "name": "sherlock",
+   "url": "https://github.com/sherlock-project/sherlock",
+   "install": "pipx install sherlock-project"
+  },
   "18": {
    "name": "superpowers",
    "url": "https://github.com/obra/superpowers",
@@ -81,6 +86,11 @@
    "name": "diagram-design",
    "url": "https://github.com/cathrynlavery/diagram-design",
    "install": "npx skills add cathrynlavery/diagram-design"
+  },
+  "DgQhWKhJHFX": {
+   "name": "ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "install": "npx ecc-universal@2.2.3 setup (or in Claude Code: /plugin marketplace add https://github.com/affaan-m/ECC then /plugin install ecc@ecc)"
   },
   "DfpdcWqFG9S": {
    "name": "Filee",

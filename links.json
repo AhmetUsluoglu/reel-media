@@ -45,6 +45,11 @@
    "url": "https://github.com/alibaba/open-code-review",
    "install": "npm install -g @alibaba-group/open-code-review"
   },
+  "28": {
+   "name": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "install": "brew install --cask stablyai/orca/orca"
+  },
   "26": {
    "name": "sherlock",
    "url": "https://github.com/sherlock-project/sherlock",
@@ -133,6 +138,11 @@
    "install": "npx skills add mvanhorn/last30days-skill -g"
   },
   "Df0Moc9Ervj": {
+   "name": "magpie",
+   "url": "https://github.com/yetone/magpie",
+   "install": "curl -fsSL https://usemagpie.ai/install.sh | sh"
+  },
+  "DgTHp-2iSfP": {
    "name": "magpie",
    "url": "https://github.com/yetone/magpie",
    "install": "curl -fsSL https://usemagpie.ai/install.sh | sh"

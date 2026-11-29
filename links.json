@@ -25,6 +25,11 @@
    "url": "https://github.com/firecrawl/firecrawl",
    "install": "cargo install firecrawl-local"
   },
+  "28": {
+   "name": "gitleaks",
+   "url": "https://github.com/gitleaks/gitleaks",
+   "install": "brew install gitleaks"
+  },
   "19": {
    "name": "last30days",
    "url": "https://github.com/mvanhorn/last30days-skill",
@@ -133,6 +138,11 @@
    "install": "npx skills add mvanhorn/last30days-skill -g"
   },
   "Df0Moc9Ervj": {
+   "name": "magpie",
+   "url": "https://github.com/yetone/magpie",
+   "install": "curl -fsSL https://usemagpie.ai/install.sh | sh"
+  },
+  "DgTHp-2iSfP": {
    "name": "magpie",
    "url": "https://github.com/yetone/magpie",
    "install": "curl -fsSL https://usemagpie.ai/install.sh | sh"

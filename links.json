@@ -5,6 +5,11 @@
    "url": "https://github.com/toeverything/AFFiNE",
    "install": "docker compose up -d (compose file from the AFFiNE releases) or the desktop app at affine.pro/download"
   },
+  "29": {
+   "name": "agent-browser",
+   "url": "https://github.com/vercel-labs/agent-browser",
+   "install": "npm install -g agent-browser && agent-browser install"
+  },
   "16": {
    "name": "craft-anything",
    "url": "https://github.com/storytold/craft-anything",
@@ -163,6 +168,11 @@
    "install": "npm install -g @alibaba-group/open-code-review"
   },
   "Df5VELAkt5m": {
+   "name": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "install": "brew install --cask stablyai/orca/orca"
+  },
+  "DgVryMkBUgB": {
    "name": "orca",
    "url": "https://github.com/stablyai/orca",
    "install": "brew install --cask stablyai/orca/orca"

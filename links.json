@@ -30,6 +30,11 @@
    "url": "https://github.com/firecrawl/firecrawl",
    "install": "cargo install firecrawl-local"
   },
+  "30": {
+   "name": "graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "install": "uv tool install graphifyy && graphify install"
+  },
   "19": {
    "name": "last30days",
    "url": "https://github.com/mvanhorn/last30days-skill",
@@ -78,6 +83,11 @@
    "install": "docker compose up -d (compose file from the AFFiNE releases) or the desktop app at affine.pro/download"
   },
   "DfpNzPqhke-": {
+   "name": "agent-browser",
+   "url": "https://github.com/vercel-labs/agent-browser",
+   "install": "npm install -g agent-browser && agent-browser install"
+  },
+  "DgYRrvft6X6": {
    "name": "agent-browser",
    "url": "https://github.com/vercel-labs/agent-browser",
    "install": "npm install -g agent-browser && agent-browser install"

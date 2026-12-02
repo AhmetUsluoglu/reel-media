@@ -82,6 +82,11 @@
    "url": "https://github.com/vercel-labs/agent-browser",
    "install": "npm install -g agent-browser && agent-browser install"
   },
+  "DgYRrvft6X6": {
+   "name": "agent-browser",
+   "url": "https://github.com/vercel-labs/agent-browser",
+   "install": "npm install -g agent-browser && agent-browser install"
+  },
   "Dfxnsd6mZnO": {
    "name": "skills",
    "url": "https://github.com/anthropics/skills",

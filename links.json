@@ -1,10 +1,5 @@
 {
  "by_n": {
-  "23": {
-   "name": "AFFiNE",
-   "url": "https://github.com/toeverything/AFFiNE",
-   "install": "docker compose up -d (compose file from the AFFiNE releases) or the desktop app at affine.pro/download"
-  },
   "16": {
    "name": "craft-anything",
    "url": "https://github.com/storytold/craft-anything",
@@ -15,11 +10,6 @@
    "url": "https://github.com/cathrynlavery/diagram-design",
    "install": "npx skills add cathrynlavery/diagram-design"
   },
-  "25": {
-   "name": "ECC",
-   "url": "https://github.com/affaan-m/ECC",
-   "install": "npx ecc-universal@2.2.3 setup (or in Claude Code: /plugin marketplace add https://github.com/affaan-m/ECC then /plugin install ecc@ecc)"
-  },
   "20": {
    "name": "firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
@@ -29,16 +19,6 @@
    "name": "last30days",
    "url": "https://github.com/mvanhorn/last30days-skill",
    "install": "npx skills add mvanhorn/last30days-skill -g"
-  },
-  "27": {
-   "name": "magpie",
-   "url": "https://github.com/yetone/magpie",
-   "install": "curl -fsSL https://usemagpie.ai/install.sh | sh"
-  },
-  "22": {
-   "name": "minimind",
-   "url": "https://github.com/jingyaogong/minimind",
-   "install": "git clone --depth 1 https://github.com/jingyaogong/minimind"
   },
   "14": {
    "name": "open-code-review",
@@ -54,19 +34,9 @@
    "name": "superpowers",
    "url": "https://github.com/obra/superpowers",
    "install": "/plugin install superpowers@claude-plugins-official"
-  },
-  "24": {
-   "name": "unslop",
-   "url": "https://github.com/heydamir/unslop",
-   "install": "claude plugin install unslop --marketplace heydamir/unslop"
   }
  },
  "by_code": {
-  "DgN8gqpgv7N": {
-   "name": "AFFiNE",
-   "url": "https://github.com/toeverything/AFFiNE",
-   "install": "docker compose up -d (compose file from the AFFiNE releases) or the desktop app at affine.pro/download"
-  },
   "DfpNzPqhke-": {
    "name": "agent-browser",
    "url": "https://github.com/vercel-labs/agent-browser",
@@ -91,11 +61,6 @@
    "name": "diagram-design",
    "url": "https://github.com/cathrynlavery/diagram-design",
    "install": "npx skills add cathrynlavery/diagram-design"
-  },
-  "DgQhWKhJHFX": {
-   "name": "ECC",
-   "url": "https://github.com/affaan-m/ECC",
-   "install": "npx ecc-universal@2.2.3 setup (or in Claude Code: /plugin marketplace add https://github.com/affaan-m/ECC then /plugin install ecc@ecc)"
   },
   "DfpdcWqFG9S": {
    "name": "Filee",
@@ -142,11 +107,6 @@
    "url": "https://github.com/mattpocock/skills",
    "install": "claude plugin install mattpocock-skills@claude-plugins-official"
   },
-  "DgLXjDcCaJX": {
-   "name": "minimind",
-   "url": "https://github.com/jingyaogong/minimind",
-   "install": "git clone --depth 1 https://github.com/jingyaogong/minimind"
-  },
   "Df5WGf0iN_z": {
    "name": "open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
@@ -186,11 +146,6 @@
    "name": "t3code",
    "url": "https://github.com/pingdotgg/t3code",
    "install": "curl -fsSL https://t3.codes/install.sh | sh"
-  },
-  "DgQYy9FtADD": {
-   "name": "unslop",
-   "url": "https://github.com/heydamir/unslop",
-   "install": "claude plugin install unslop --marketplace heydamir/unslop"
   }
  }
 }

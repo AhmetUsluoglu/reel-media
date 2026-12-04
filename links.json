@@ -25,6 +25,11 @@
    "url": "https://github.com/affaan-m/ECC",
    "install": "npx ecc-universal@2.2.3 setup (or in Claude Code: /plugin marketplace add https://github.com/affaan-m/ECC then /plugin install ecc@ecc)"
   },
+  "30": {
+   "name": "graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "install": "uv tool install graphifyy && graphify install"
+  },
   "20": {
    "name": "firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
@@ -117,12 +122,22 @@
    "url": "https://github.com/KnifeLemon/Filee",
    "install": ""
   },
+  "DgdZPCVB_6N": {
+   "name": "Filee",
+   "url": "https://github.com/KnifeLemon/Filee",
+   "install": "winget install KnifeLemon.Filee"
+  },
   "DgF0EppARb7": {
    "name": "firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "install": "cargo install firecrawl-local"
   },
   "Df752n1FQBr": {
+   "name": "graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "install": "uv tool install graphifyy && graphify install"
+  },
+  "Dga1Tx4pg8C": {
    "name": "graphify",
    "url": "https://github.com/Graphify-Labs/graphify",
    "install": "uv tool install graphifyy && graphify install"

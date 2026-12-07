@@ -10,6 +10,11 @@
    "url": "https://github.com/vercel-labs/agent-browser",
    "install": "npm install -g agent-browser && agent-browser install"
   },
+  "34": {
+   "name": "skills",
+   "url": "https://github.com/anthropics/skills",
+   "install": "/plugin marketplace add anthropics/skills"
+  },
   "16": {
    "name": "craft-anything",
    "url": "https://github.com/storytold/craft-anything",
@@ -40,6 +45,11 @@
    "url": "https://github.com/mvanhorn/last30days-skill",
    "install": "npx skills add mvanhorn/last30days-skill -g"
   },
+  "31": {
+   "name": "last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "install": "npx skills add mvanhorn/last30days-skill -g"
+  },
   "27": {
    "name": "magpie",
    "url": "https://github.com/yetone/magpie",
@@ -51,6 +61,11 @@
    "install": "git clone --depth 1 https://github.com/jingyaogong/minimind"
   },
   "14": {
+   "name": "open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "install": "npm install -g @alibaba-group/open-code-review"
+  },
+  "33": {
    "name": "open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
    "install": "npm install -g @alibaba-group/open-code-review"
@@ -162,6 +177,11 @@
    "url": "https://github.com/mvanhorn/last30days-skill",
    "install": "npx skills add mvanhorn/last30days-skill -g"
   },
+  "Dgf-rAUht-W": {
+   "name": "last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "install": "npx skills add mvanhorn/last30days-skill -g"
+  },
   "Df0Moc9Ervj": {
    "name": "magpie",
    "url": "https://github.com/yetone/magpie",
@@ -183,6 +203,11 @@
    "install": "git clone --depth 1 https://github.com/jingyaogong/minimind"
   },
   "Df5WGf0iN_z": {
+   "name": "open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "install": "npm install -g @alibaba-group/open-code-review"
+  },
+  "DglHF4Mih4L": {
    "name": "open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
    "install": "npm install -g @alibaba-group/open-code-review"

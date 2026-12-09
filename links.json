@@ -10,16 +10,6 @@
    "url": "https://github.com/vercel-labs/agent-browser",
    "install": "npm install -g agent-browser && agent-browser install"
   },
-  "34": {
-   "name": "skills",
-   "url": "https://github.com/anthropics/skills",
-   "install": "/plugin marketplace add anthropics/skills"
-  },
-  "31": {
-   "name": "last30days-skill",
-   "url": "https://github.com/mvanhorn/last30days-skill",
-   "install": "npx skills add mvanhorn/last30days-skill -g"
-  },
   "16": {
    "name": "craft-anything",
    "url": "https://github.com/storytold/craft-anything",
@@ -50,7 +40,7 @@
    "url": "https://github.com/mvanhorn/last30days-skill",
    "install": "npx skills add mvanhorn/last30days-skill -g"
   },
-  "35": {
+  "31": {
    "name": "last30days-skill",
    "url": "https://github.com/mvanhorn/last30days-skill",
    "install": "npx skills add mvanhorn/last30days-skill -g"
@@ -94,6 +84,16 @@
    "name": "unslop",
    "url": "https://github.com/heydamir/unslop",
    "install": "claude plugin install unslop --marketplace heydamir/unslop"
+  },
+  "34": {
+   "name": "skills",
+   "url": "https://github.com/anthropics/skills",
+   "install": "/plugin marketplace add anthropics/skills"
+  },
+  "35": {
+   "name": "last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "install": "npx skills add mvanhorn/last30days-skill -g"
   }
  },
  "by_code": {
@@ -112,17 +112,7 @@
    "url": "https://github.com/vercel-labs/agent-browser",
    "install": "npm install -g agent-browser && agent-browser install"
   },
-  "DgnwhXWtDs9": {
-   "name": "agent-browser",
-   "url": "https://github.com/vercel-labs/agent-browser",
-   "install": "npm install -g agent-browser && agent-browser install"
-  },
   "Dfxnsd6mZnO": {
-   "name": "skills",
-   "url": "https://github.com/anthropics/skills",
-   "install": "/plugin marketplace add anthropics/skills"
-  },
-  "DgqUCmAJnml": {
    "name": "skills",
    "url": "https://github.com/anthropics/skills",
    "install": "/plugin marketplace add anthropics/skills"
@@ -131,11 +121,6 @@
    "name": "claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
    "install": "npx claude-mem install --provider claude"
-  },
-  "DgiineOBWzD": {
-   "name": "CLI-Anything",
-   "url": "https://github.com/HKUDS/CLI-Anything",
-   "install": "/plugin marketplace add HKUDS/CLI-Anything && /plugin install cli-anything"
   },
   "Df76ziXmZFH": {
    "name": "craft-anything",
@@ -276,6 +261,21 @@
    "name": "unslop",
    "url": "https://github.com/heydamir/unslop",
    "install": "claude plugin install unslop --marketplace heydamir/unslop"
+  },
+  "DgnwhXWtDs9": {
+   "name": "agent-browser",
+   "url": "https://github.com/vercel-labs/agent-browser",
+   "install": "npm install -g agent-browser && agent-browser install"
+  },
+  "DgqUCmAJnml": {
+   "name": "skills",
+   "url": "https://github.com/anthropics/skills",
+   "install": "/plugin marketplace add anthropics/skills"
+  },
+  "DgiineOBWzD": {
+   "name": "CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "install": "/plugin marketplace add HKUDS/CLI-Anything && /plugin install cli-anything"
   }
  }
 }

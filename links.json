@@ -70,11 +70,6 @@
    "url": "https://github.com/stablyai/orca",
    "install": "brew install --cask stablyai/orca/orca"
   },
-  "34": {
-   "name": "sculta",
-   "url": "https://github.com/wrong-nebula/sculta",
-   "install": "npx sculta-3d"
-  },
   "26": {
    "name": "sherlock",
    "url": "https://github.com/sherlock-project/sherlock",
@@ -231,11 +226,6 @@
    "name": "Scrapling",
    "url": "https://github.com/D4Vinci/Scrapling",
    "install": "pip install \"scrapling[fetchers]\" && scrapling install"
-  },
-  "Dg8XGd5JDC5": {
-   "name": "sculta",
-   "url": "https://github.com/wrong-nebula/sculta",
-   "install": "npx sculta-3d"
   },
   "DfxmpAvCBNN": {
    "name": "security-audit-skill",

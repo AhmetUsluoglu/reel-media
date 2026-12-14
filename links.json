@@ -232,6 +232,11 @@
    "url": "https://github.com/D4Vinci/Scrapling",
    "install": "pip install \"scrapling[fetchers]\" && scrapling install"
   },
+  "Dg8XGd5JDC5": {
+   "name": "sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "install": "npx sculta-3d"
+  },
   "DfxmpAvCBNN": {
    "name": "security-audit-skill",
    "url": "https://github.com/cloudflare/security-audit-skill",

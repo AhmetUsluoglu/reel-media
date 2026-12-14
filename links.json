@@ -70,6 +70,11 @@
    "url": "https://github.com/stablyai/orca",
    "install": "brew install --cask stablyai/orca/orca"
   },
+  "34": {
+   "name": "sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "install": "npx sculta-3d"
+  },
   "26": {
    "name": "sherlock",
    "url": "https://github.com/sherlock-project/sherlock",

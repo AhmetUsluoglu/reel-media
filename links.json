@@ -35,6 +35,11 @@
    "url": "https://github.com/firecrawl/firecrawl",
    "install": "cargo install firecrawl-local"
   },
+  "30": {
+   "name": "graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "install": "uv tool install graphifyy && graphify install"
+  },
   "19": {
    "name": "last30days",
    "url": "https://github.com/mvanhorn/last30days-skill",

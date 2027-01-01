@@ -35,6 +35,11 @@
    "url": "https://github.com/firecrawl/firecrawl",
    "install": "cargo install firecrawl-local"
   },
+  "28": {
+   "name": "gitleaks",
+   "url": "https://github.com/gitleaks/gitleaks",
+   "install": "brew install gitleaks"
+  },
   "19": {
    "name": "last30days",
    "url": "https://github.com/mvanhorn/last30days-skill",

@@ -10,6 +10,11 @@
    "url": "https://github.com/vercel-labs/agent-browser",
    "install": "npm install -g agent-browser && agent-browser install"
   },
+  "34": {
+   "name": "skills",
+   "url": "https://github.com/anthropics/skills",
+   "install": "/plugin marketplace add anthropics/skills"
+  },
   "16": {
    "name": "craft-anything",
    "url": "https://github.com/storytold/craft-anything",
